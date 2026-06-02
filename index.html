@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubra como escolher o melhor grão de café para o seu paladar. Faça o nosso quiz interativo e aprenda sobre espécies, torras, altitudes e métodos de preparo.">
+    <title>Grão Ideal - Guia Definitivo de Grãos de Café</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">☕</span>
+                <span class="logo-text">Grão <span class="accent">Ideal</span></span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#especies" class="nav-link">Espécies</a>
+                <a href="#torras" class="nav-link">Torras</a>
+                <a href="#origem" class="nav-link">Processos & Origem</a>
+                <a href="#quiz" class="nav-link btn-nav">Achar Meu Café</a>
+            </nav>
+            <button class="mobile-toggle" aria-label="Abrir menu" id="mobile-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg" style="background-image: linear-gradient(to bottom, rgba(15, 10, 8, 0.7), rgba(15, 10, 8, 0.95)), url('assets/hero.png');"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">O Guia Definitivo do Café Especial</span>
+                    <h1>Desvende a arte de escolher o <span class="accent">grão perfeito</span></h1>
+                    <p>Nem todo grão de café é igual. A espécie, o tipo de torra, a altitude e o processamento criam um universo de sabores únicos. Descubra qual perfil combina melhor com o seu paladar.</p>
+                    <div class="hero-actions">
+                        <a href="#quiz" class="btn btn-primary">Iniciar Coffee Finder</a>
+                        <a href="#especies" class="btn btn-secondary">Aprender Primeiro</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Especies Section -->
+        <section id="especies" class="section especies">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01. Botânica do Café</span>
+                    <h2>Arábica vs. Robusta (Conilon)</h2>
+                    <p class="section-desc">A jornada do sabor começa na espécie da planta. Conheça as duas principais espécies cultivadas no mundo.</p>
+                </div>
+                
+                <div class="grid grid-2">
+                    <!-- Arabica Card -->
+                    <div class="card card-species arabica-card">
+                        <div class="card-badge">Cafés Especiais</div>
+                        <div class="species-header">
+                            <h3>Coffea Arabica</h3>
+                            <span class="species-share">60% da produção global</span>
+                        </div>
+                        <p class="species-desc">Cultivado em altitudes elevadas (acima de 800m), o Arábica é a escolha dos apreciadores de cafés gourmet e especiais devido à sua complexidade.</p>
+                        <ul class="species-features">
+                            <li>
+                                <span class="feature-icon">🍬</span>
+                                <div>
+                                    <strong>Sabor & Notas:</strong> Doce, ácido, com notas florais, frutadas e achocolatadas.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="feature-icon">⚡</span>
+                                <div>
+                                    <strong>Cafeína:</strong> Baixa (cerca de 1.2% a 1.5%), proporcionando uma bebida mais suave.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="feature-icon">🌱</span>
+                                <div>
+                                    <strong>Complexidade:</strong> Alta acidez e corpo que varia de leve a médio.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Robusta/Conilon Card -->
+                    <div class="card card-species robusta-card">
+                        <div class="card-badge secondary">Corpo & Intensidade</div>
+                        <div class="species-header">
+                            <h3>Coffea Canephora (Robusta/Conilon)</h3>
+                            <span class="species-share">40% da produção global</span>
+                        </div>
+                        <p class="species-desc">Uma planta extremamente resistente que cresce em altitudes mais baixas. Muito utilizada em blends de espresso e cafés solúveis pelo seu alto rendimento.</p>
+                        <ul class="species-features">
+                            <li>
+                                <span class="feature-icon">🪵</span>
+                                <div>
+                                    <strong>Sabor & Notas:</strong> Notas terrosas, amadeiradas, com sabor marcante e amargor proeminente.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="feature-icon">⚡</span>
+                                <div>
+                                    <strong>Cafeína:</strong> Alta (cerca de 2.2% a 2.7%), quase o dobro do Arábica.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="feature-icon">🌱</span>
+                                <div>
+                                    <strong>Complexidade:</strong> Baixa acidez, bebida muito encorpada e com excelente crema.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Torras Section -->
+        <section id="torras" class="section torras">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02. A Transformação</span>
+                    <h2>A Influência da Torra</h2>
+                    <p class="section-desc">A torra é a alquimia que liberta os óleos essenciais e os açúcares dos grãos verdes. Ela muda drasticamente o sabor da sua xícara.</p>
+                </div>
+
+                <div class="roast-showcase card">
+                    <div class="roast-image-container">
+                        <img src="assets/roasts.png" alt="Diferentes níveis de torra de café" class="roast-img">
+                    </div>
+                    <div class="roast-details-grid">
+                        <div class="roast-info-col">
+                            <div class="roast-marker clara"></div>
+                            <h4>Torra Clara (Light)</h4>
+                            <p>Preserva a acidez natural, notas frutadas e florais do grão. O café fica com corpo mais leve, cor semelhante ao chá e sem óleos na superfície. Ideal para cafés especiais de alta altitude.</p>
+                            <span class="roast-meta">Foco: Acidez & Notas Cítricas</span>
+                        </div>
+                        <div class="roast-info-col">
+                            <div class="roast-marker media"></div>
+                            <h4>Torra Média (Medium)</h4>
+                            <p>O equilíbrio perfeito. Reduz um pouco a acidez original enquanto desenvolve a doçura natural e notas de caramelo, chocolate e nozes. Apresenta corpo médio e textura aveludada.</p>
+                            <span class="roast-meta">Foco: Equilíbrio & Doçura</span>
+                        </div>
+                        <div class="roast-info-col">
+                            <div class="roast-marker escura"></div>
+                            <h4>Torra Escura (Dark)</h4>
+                            <p>Minimiza a acidez e destaca o amargor do próprio processo de torrefação. O grão fica brilhante devido aos óleos que migram para a superfície. Apresenta notas de cacau amargo, tostado e fumaça.</p>
+                            <span class="roast-meta">Foco: Corpo & Intensidade</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Origem & Processos Section -->
+        <section id="origem" class="section origem">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03. O Terroir e o Pós-Colheita</span>
+                    <h2>Processamento & Altitude</h2>
+                    <p class="section-desc">Onde o café cresce e como ele é processado após a colheita define a base das notas sensoriais.</p>
+                </div>
+
+                <div class="grid grid-3">
+                    <div class="card info-card">
+                        <div class="info-icon">💧</div>
+                        <h3>Processo Lavado (Washed)</h3>
+                        <p>A polpa é totalmente removida antes da secagem. Isso resulta em um café extremamente limpo na boca, com acidez brilhante e notas florais e cítricas muito nítidas.</p>
+                        <span class="info-label">Perfil: Limpo & Ácido</span>
+                    </div>
+                    <div class="card info-card">
+                        <div class="info-icon">☀️</div>
+                        <h3>Processo Natural</h3>
+                        <p>O fruto seca inteiro sob o sol. Os açúcares da polpa penetram no grão durante a secagem lenta, gerando uma bebida encorpada, de doçura intensa e ricas notas frutadas.</p>
+                        <span class="info-label">Perfil: Doce & Encorpado</span>
+                    </div>
+                    <div class="card info-card">
+                        <div class="info-icon">⛰️</div>
+                        <h3>A Regra da Altitude</h3>
+                        <p>Quanto maior a altitude (1000m+), mais lenta é a maturação do fruto. Isso permite que o grão acumule mais nutrientes e açúcares complexos, elevando a acidez e qualidade geral.</p>
+                        <span class="info-label">Perfil: Complexo & Premium</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="section quiz-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Coffee Finder</span>
+                    <h2>Descubra seu perfil de café ideal</h2>
+                    <p class="section-desc">Responda a 4 perguntas simples e nosso algoritmo recomendará o tipo de grão perfeito para a sua rotina e paladar.</p>
+                </div>
+
+                <div class="quiz-container card glass" id="quiz-box">
+                    <!-- Progress Bar -->
+                    <div class="quiz-progress-wrapper">
+                        <div class="quiz-progress-bar" id="progress-bar" style="width: 0%;"></div>
+                    </div>
+
+                    <!-- Step 1: Acidity & Sweetness Preference -->
+                    <div class="quiz-step active" data-step="1">
+                        <h3 class="quiz-question">1. O que você mais busca em uma xícara de café?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-opt-btn" data-value="acid_fruit">
+                                <span class="opt-emoji">🍊</span>
+                                <span class="opt-title">Notas frutadas e acidez cítrica</span>
+                                <span class="opt-desc">Gosto de cafés refrescantes, leves e complexos</span>
+                            </button>
+                            <button class="quiz-opt-btn" data-value="sweet_chocolate">
+                                <span class="opt-emoji">🍫</span>
+                                <span class="opt-title">Caramelo, chocolate e alta doçura</span>
+                                <span class="opt-desc">Prefiro um sabor equilibrado, redondo e aveludado</span>
+                            </button>
+                            <button class="quiz-opt-btn" data-value="strong_bitter">
+                                <span class="opt-emoji">🪵</span>
+                                <span class="opt-title">Bebida forte, encorpada e marcante</span>
+                                <span class="opt-desc">Gosto daquele café tradicional com sabor intenso e amargo</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Brew Method -->
+                    <div class="quiz-step" data-step="2">
+                        <h3 class="quiz-question">2. Qual é o seu método de preparo preferido no dia a dia?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-opt-btn" data-value="filter">
+                                <span class="opt-emoji">🧪</span>
+                                <span class="opt-title">Filtro (V60, Melitta, Prensa Francesa)</span>
+                                <span class="opt-desc">Gosto de apreciar o café com calma, em copo maior</span>
+                            </button>
+                            <button class="quiz-opt-btn" data-value="espresso">
+                                <span class="opt-emoji">☕</span>
+                                <span class="opt-title">Espresso ou Cafeteira Italiana (Moka)</span>
+                                <span class="opt-desc">Prefiro uma dose curta, concentrada e densa</span>
+                            </button>
+                            <button class="quiz-opt-btn" data-value="milk">
+                                <span class="opt-emoji">🥛</span>
+                                <span class="opt-title">Café com Leite, Cappuccino ou Latte</span>
+                                <span class="opt-desc">Costumo misturar o café com leite ou bebidas vegetais</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Intensity & Caffeine -->
+                    <div class="quiz-step" data-step="3">
+                        <h3 class="quiz-question">3. Qual a sua tolerância ou preferência por cafeína/intensidade?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-opt-btn" data-value="smooth">
+                                <span class="opt-emoji">🍃</span>
+                                <span class="opt-title">Bebida leve e estimulante suave</span>
+                                <span class="opt-desc">Bebo várias xícaras ao dia, não quero nada pesado</span>
+                            </button>
+                            <button class="quiz-opt-btn" data-value="medium">
+                                <span class="opt-emoji">⚡</span>
+                                <span class="opt-title">Energia equilibrada</span>
+                                <span class="opt-desc">Um bom impulso de energia, mas sem perder o sabor suave</span>
+                            </button>
+                            <button class="quiz-opt-btn" data-value="high">
+                                <span class="opt-emoji">🔥</span>
+                                <span class="opt-title">Carga máxima de energia</span>
+                                <span class="opt-desc">Preciso de um café bem forte para acordar e focar</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Sensory Profile -->
+                    <div class="quiz-step" data-step="4">
+                        <h3 class="quiz-question">4. O que você acha de cafés com notas exóticas (ex: flores, frutas vermelhas, especiarias)?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-opt-btn" data-value="love_it">
+                                <span class="opt-emoji">✨</span>
+                                <span class="opt-title">Adoro! Quero experimentar sabores diferentes</span>
+                                <span class="opt-desc">Gosto quando o café me surpreende com aromas exóticos</span>
+                            </button>
+                            <button class="quiz-opt-btn" data-value="classic">
+                                <span class="opt-emoji">🏡</span>
+                                <span class="opt-title">Prefiro o clássico sabor de café</span>
+                                <span class="opt-desc">Chocolate, nozes e caramelo são minha zona de conforto</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 5: Result Card (Hidden Initially) -->
+                    <div class="quiz-step result-step" data-step="result" id="quiz-result">
+                        <div class="result-header">
+                            <span class="result-badge">Sua Recomendação</span>
+                            <h3 id="result-title">Café Arábica Especial - Torra Média</h3>
+                            <p class="result-subtitle" id="result-subtitle">Ideal para Filtros e paladares equilibrados</p>
+                        </div>
+                        
+                        <div class="result-body-grid">
+                            <div class="result-desc-col">
+                                <p id="result-description">Com base nas suas respostas, você vai adorar um café da espécie <strong>Arábica</strong> com uma <strong>Torra Média</strong>. Esse perfil traz notas marcantes de chocolate e caramelo, com doçura muito presente e acidez sutil, perfeito para extrações em métodos de filtro como V60 ou Aeropress.</p>
+                                
+                                <div class="result-stats">
+                                    <div class="stat-item">
+                                        <span class="stat-name">Doçura</span>
+                                        <div class="stat-bar-container"><div class="stat-bar" id="bar-sweetness" style="width: 80%;"></div></div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-name">Acidez</span>
+                                        <div class="stat-bar-container"><div class="stat-bar" id="bar-acidity" style="width: 50%;"></div></div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-name">Corpo</span>
+                                        <div class="stat-bar-container"><div class="stat-bar" id="bar-body" style="width: 70%;"></div></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="result-details-col">
+                                <div class="detail-box">
+                                    <strong>📍 Regiões Recomendadas:</strong>
+                                    <p id="result-regions">Sul de Minas, Alta Mogiana ou Cerrado Mineiro (Altitudes entre 900m e 1200m).</p>
+                                </div>
+                                <div class="detail-box">
+                                    <strong>💡 Dica de Preparo:</strong>
+                                    <p id="result-brew-tip">Moagem média-fina. Se fizer no filtro, escalde o papel antes e use uma proporção de 10g de café para 150ml de água.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="result-actions">
+                            <button class="btn btn-primary" id="btn-restart">Fazer o Quiz Novamente</button>
+                            <a href="#origem" class="btn btn-secondary">Entender Detalhes</a>
+                        </div>
+                    </div>
+
+                    <!-- Navigation inside quiz -->
+                    <div class="quiz-nav" id="quiz-nav">
+                        <button class="btn-quiz-nav btn-prev" id="btn-prev" disabled>Voltar</button>
+                        <span class="quiz-step-indicator" id="step-indicator">Passo 1 de 4</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery / Visual Section -->
+        <section class="section gallery-section">
+            <div class="container grid grid-2-equal align-center">
+                <div class="gallery-text">
+                    <span class="section-tag">A Experiência Completa</span>
+                    <h2>Mais que uma bebida, um ritual de bem-estar</h2>
+                    <p>Ao escolher grãos de alta qualidade, você não apenas desfruta de um sabor limpo e livre de impurezas, mas também apoia uma cadeia justa de produtores locais que cuidam de cada grão com paixão. Mudar sua forma de tomar café transforma as suas manhãs.</p>
+                    <div class="quote-box">
+                        <p class="quote">"O café ideal não é o mais caro, mas sim aquele que se conecta com as suas memórias e o seu momento do dia."</p>
+                    </div>
+                </div>
+                <div class="gallery-image-wrapper">
+                    <img src="assets/brewed.png" alt="Xícara de café especial fresca" class="gallery-img">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon">☕</span>
+                    <span class="logo-text">Grão <span class="accent">Ideal</span></span>
+                </a>
+                <p>O guia definitivo para os entusiastas da terceira onda do café especial.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="#especies">Espécies</a>
+                <a href="#torras">Guia de Torras</a>
+                <a href="#origem">Processamento</a>
+                <a href="#quiz">Coffee Finder</a>
+            </div>
+            <div class="footer-credits">
+                <p>&copy; 2026 Grão Ideal. Desenvolvido para amantes do bom café.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Principal -->
+    <script src="script.js"></script>
+</body>
+</html>
